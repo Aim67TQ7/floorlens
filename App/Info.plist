@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>UILaunchScreen</key><dict/>
+<key>NSCameraUsageDescription</key><string>Photograph the workstation for your review.</string>
+</dict></plist>
