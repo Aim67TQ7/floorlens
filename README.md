@@ -1,5 +1,7 @@
 # FloorLens
 
+[![checks](https://github.com/Aim67TQ7/floorlens/actions/workflows/ci.yml/badge.svg)](https://github.com/Aim67TQ7/floorlens/actions/workflows/ci.yml)
+
 An iPhone app for 3S and 5S workplace audits on the shop floor. A reviewer photographs a workstation, marks each inspected unit as pass or miss directly on the photo, and gets a scored report with a recovery list and a trend across visits. It is written in SwiftUI with no third-party dependencies and no backend.
 
 ## What is worth reading

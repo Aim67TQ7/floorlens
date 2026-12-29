@@ -1,0 +1,14 @@
+name: checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  scoring:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: swiftc App/Review.swift App/Record.swift Tests/Scoring.swift -o "$RUNNER_TEMP/scoring"
+      - run: '"$RUNNER_TEMP/scoring"'
